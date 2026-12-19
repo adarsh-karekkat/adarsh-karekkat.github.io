@@ -61,6 +61,15 @@
 
     // gold cores, drawn once
     cctx.clearRect(0, 0, W, H);
+    const GLOW = 6;                          // soft halo radius (px)
+    for (const [x, y] of vortices) {
+      if (x < -GLOW || x > W + GLOW || y < -GLOW || y > H + GLOW) continue;
+      const g = cctx.createRadialGradient(x, y, 0, x, y, GLOW);
+      g.addColorStop(0, 'rgba(255, 212, 115, 0.35)');
+      g.addColorStop(1, 'rgba(255, 212, 115, 0)');
+      cctx.fillStyle = g;
+      cctx.fillRect(x - GLOW, y - GLOW, 2 * GLOW, 2 * GLOW);
+    }
     cctx.fillStyle = 'rgb(255, 212, 115)';   // bright gold, fully opaque
     cctx.beginPath();
     for (const [x, y] of vortices) {
