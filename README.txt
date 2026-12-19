@@ -1,4 +1,4 @@
-Personal website of Adarsh Karekkat: https://adarsh-karekkat.github.io/adarshk.github.io/
+Personal website of Adarsh Karekkat: https://adarsh-karekkat.github.io/
 
 Static single page (index.html, assets/css/style.css, assets/js/vortex-bg.js).
 To add a publication, copy one <li class="pub"> block in index.html.
