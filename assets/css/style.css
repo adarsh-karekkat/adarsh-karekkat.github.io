@@ -30,8 +30,8 @@ body::before {
   content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
   background:
     /* reading lane: dims the vortices behind the text column, leaves the margins vivid */
-    linear-gradient(90deg, transparent calc(50% - 680px), rgba(8, 12, 24, 0.31) calc(50% - 540px),
-      rgba(8, 12, 24, 0.31) calc(50% + 540px), transparent calc(50% + 680px)),
+    linear-gradient(90deg, transparent calc(50% - 680px), rgba(8, 12, 24, 0.43) calc(50% - 540px),
+      rgba(8, 12, 24, 0.43) calc(50% + 540px), transparent calc(50% + 680px)),
     radial-gradient(900px 600px at 85% -10%, rgba(110, 200, 235, 0.10), transparent 70%),
     radial-gradient(700px 500px at -10% 110%, rgba(240, 190, 90, 0.06), transparent 70%);
 }

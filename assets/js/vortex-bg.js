@@ -61,7 +61,7 @@
 
     // gold cores, drawn once
     cctx.clearRect(0, 0, W, H);
-    cctx.fillStyle = 'rgba(240, 190, 90, 0.9)';   // matches the old look (redrawn every frame, they saturated)
+    cctx.fillStyle = 'rgb(255, 212, 115)';   // bright gold, fully opaque
     cctx.beginPath();
     for (const [x, y] of vortices) {
       if (x < -5 || x > W + 5 || y < -5 || y > H + 5) continue;
