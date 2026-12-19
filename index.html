@@ -1,217 +1,356 @@
-<!DOCTYPE HTML>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Adarsh Karekkat · Theoretical Physicist</title>
+  <meta name="description" content="Adarsh Karekkat, PhD researcher at LPC Caen. Superfluidity and superconductivity in neutron stars: many-body theory, large-scale numerics and quantitative modelling." />
+  <meta name="google-site-verification" content="KkecCpf-X48OpwRJKnysTiGDX5E6YQrqnaHKTgTkpeQ" />
+  <meta property="og:title" content="Adarsh Karekkat · Theoretical Physicist" />
+  <meta property="og:description" content="Superfluidity in neutron stars: many-body theory, large-scale numerics and quantitative modelling." />
+  <meta property="og:type" content="profile" />
+  <meta property="og:image" content="images/portrait.jpg" />
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600;700&display=swap" />
+  <link rel="stylesheet" href="assets/css/fontawesome-all.min.css" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Adarsh Karekkat",
+    "jobTitle": "PhD researcher in theoretical nuclear astrophysics",
+    "affiliation": { "@type": "Organization", "name": "LPC Caen (CNRS/IN2P3, Université de Caen Normandie, ENSICAEN)" },
+    "alumniOf": "IISER Thiruvananthapuram",
+    "email": "mailto:karekkat@lpccaen.in2p3.fr",
+    "sameAs": [
+      "https://orcid.org/0009-0003-4812-1047",
+      "https://inspirehep.net/authors/2938666",
+      "https://www.linkedin.com/in/adarsh-karekkat-7432b5220",
+      "https://github.com/adarsh-karekkat"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <canvas id="vortex-bg" aria-hidden="true"></canvas>
+  <!-- hides the faint residue (opacity <= 18/255) that canvas fading leaves behind -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <filter id="trail-cut" color-interpolation-filters="sRGB">
+      <feComponentTransfer><feFuncA type="linear" slope="1.07" intercept="-0.078" /></feComponentTransfer>
+    </filter>
+  </svg>
 
-<html>
-	<head>
-		<title>Adarsh Karekkat</title>
-		<meta charset="utf-8" />
-		<!--<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" /> -->
-		<meta name="google-site-verification" content="KkecCpf-X48OpwRJKnysTiGDX5E6YQrqnaHKTgTkpeQ" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-	</head>
-	<body class="is-preload landing">
-		<div id="page-wrapper">
+  <nav class="nav">
+    <div class="wrap">
+      <a class="brand" href="#top">Adarsh Karekkat</a>
+      <ul>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li class="opt"><a href="#experience">Experience</a></li>
+        <li class="opt"><a href="#skills">Skills</a></li>
+        <li class="opt"><a href="#inventions">Inventions</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
 
-			<!-- Header -->
-				<header id="header">
-					<h1 id="logo"><b><a href="index.html">O_slyfox_O</a></b></h1>
-					<nav id="nav">
-						<ul>
-							<li><b><a href="index.html">Home</a></b></li>
-							<li>
-								<b><a href="#">Layouts</a></b>
-								<ul>
-									<li><b><a href="left-sidebar.html">Left Sidebar</a></b></li>
-									<li><b><a href="right-sidebar.html">Right Sidebar</a></b></li>
-									<li><b><a href="no-sidebar.html">No Sidebar</a></b></li>
-									<li>
-										<a href="#">Submenu</a>
-										<ul>
-											<li><a href="#">Option 1</a></li>
-											<li><a href="#">Option 2</a></li>
-											<li><a href="#">Option 3</a></li>
-											<li><a href="#">Option 4</a></li>
-										</ul>
-									</li>
-								</ul>
-							</li>
-							<li><b><a href="elements.html">Projects</a></b></li>
-							<li><b><a href="#" class="button primary">Contact</a></b></li>
-						</ul>
-					</nav>
-				</header>
+  <main id="top">
 
-			<!-- Banner -->
-				<section id="banner">
-					<div class="content">
-						<header>
-							<h2>Adarsh Karekkat</h2>
-							<p><b>Astrophysics PhD working on Neutron stars.</b><br />
-							<b>(And some completely unrelated robotics)</b></p>
-						</header>
-						<span class="image"><img src="images/pic01.jpg" alt="" /></span>
-					</div>
-					<a href="#one" class="goto-next scrolly">Next</a>
-				</section>
+    <!-- Hero -->
+    <header class="hero">
+      <div class="wrap">
+        <div>
+          <div class="eyebrow">Theoretical physicist · Quantitative modeller</div>
+          <h1>Adarsh Karekkat</h1>
+          <p class="lead">I study matter at the most extreme densities in the Universe, the superfluid interiors of
+            neutron stars. My approach is phenomenological modelling: reduce a hard many-body problem to the
+            simplest model that still captures what matters. I then run it through large-scale simulations and
+            calibrate it until it matches the numbers quantitatively.</p>
+          <p class="where"><i class="fas fa-map-marker-alt"></i>&nbsp; PhD researcher at
+            <a href="https://www.lpc-caen.in2p3.fr/">LPC Caen</a> (CNRS/IN2P3 &amp; Université de Caen Normandie), France</p>
+          <div class="links">
+            <a class="btn primary" href="mailto:karekkat@lpccaen.in2p3.fr"><i class="fas fa-envelope"></i> Email</a>
+            <!-- <a class="btn" href="files/CV_Adarsh_Karekkat.pdf"><i class="fas fa-file-alt"></i> CV</a> -->
+            <a class="btn" href="https://inspirehep.net/authors/2938666"><span class="tag">INSPIRE</span></a>
+            <a class="btn" href="https://orcid.org/0009-0003-4812-1047"><i class="fab fa-orcid"></i> ORCID</a>
+            <a class="btn" href="https://www.linkedin.com/in/adarsh-karekkat-7432b5220"><i class="fab fa-linkedin-in"></i> LinkedIn</a>
+            <a class="btn" href="https://github.com/adarsh-karekkat"><i class="fab fa-github"></i> GitHub</a>
+          </div>
+        </div>
+        <div class="portrait-col">
+          <img class="portrait" src="images/portrait.jpg" alt="Portrait of Adarsh Karekkat" />
+        </div>
+      </div>
+    </header>
 
-			<!-- One -->
-				<section id="one" class="spotlight style1 bottom">
-					<span class="image fit main"><img src="images/pic02.jpg" alt="" /></span>
-					<div class="content">
-						<div class="container">
-							<div class="row">
-								<div class="col-4 col-12-medium">
-									<header>
-										<h2>Who Am I?</h2>
-										<p><b>Adarsh Karekkat is a PhD researcher at <a href="https://www.lpc-caen.in2p3.fr/">LPC Caen</a>.</b></p>
-									</header>
-								</div>
-								<div class="col-4 col-12-medium">
-									<p><b>He is an Indian researcher working in the field of astrophysics
-									as a part of the Theory and Phenomenology group with <a href="https://www.lpc-caen.in2p3.fr/francesca-gulminelli-loin-du-modele-standard/">
-									Prof. Francesca Gulminelli</a> and <a href="https://annuaire.in2p3.fr/7451-9837/marco-antonelli"> Dr. Marco Antonelli</a> as his advisors.
-									He graduated with his Master's from IISER Trivandrum in 2023. His work usually involves theory
-									and numerical caluclations via Python.</b></p>
-								</div>
-								<div class="col-4 col-12-medium">
-									<p><b>His current project is to study the interplay between the superfluid 
-									neutrons and superconducting protons in the cores of neutron stars. Matter has exotic properties
-									at extreme densities and this interests him. Neutron stars are the densest dierctly 
-									observable objects in the universe and so, they naturally became his theoretical playground</b>.</p>
-								</div>
-							</div>
-						</div>
-					</div>
-					<a href="#two" class="goto-next scrolly">Next</a>
-				</section>
+    <!-- Highlights -->
+    <div class="wrap">
+      <div class="stats">
+        <div class="stat"><b>4</b><span>publications &amp; preprints in nuclear astrophysics</span></div>
+        <div class="stat"><b>Patent</b><span>granted, a $27 ultra-sensitive fluorimeter</span></div>
+        <div class="stat"><b>iGEM 2023</b><span>Undergraduate Diagnostics track prize</span></div>
+        <div class="stat"><b>98.5<small>th</small></b><span>percentile in JEE, among ~1.3 million candidates</span></div>
+      </div>
+    </div>
 
-			<!-- Two -->
-				<section id="two" class="spotlight style2 right">
-					<span class="image fit main"><img src="images/pic03.gif" alt="" /></span>
-					<div class="content">
-						<header>
-							<h2>Electronics and Hobbies</h2>
-							<p><b>He occasionally builds projects (hoping for useful ones) with Arduinos or ESPs</b></p>
-						</header>
-						<p><b>He has built several small projects as a part of his hobby. An ultra-sensitive fluorimeter (patent-pending), a rubens tube, an auto-titrator etc.
-						and some others for fun. Some of them have qualified for competitions and won him a little bit of prize money too!</b></p>
-						<ul class="actions">
-							<li><a href="#" class="button">Learn More</a></li>
-						</ul>
-					</div>
-					<a href="#three" class="goto-next scrolly">Next</a>
-				</section>
+    <!-- About / Research -->
+    <section id="research" class="block">
+      <div class="wrap">
+        <h2>Research</h2>
+        <p class="section-sub">A neutron star packs more than the Sun's mass into a city-sized sphere. Below its
+          crust, neutrons form a superfluid and protons a superconductor. Rotation and magnetic fields thread
+          this matter with quantised vortices and flux tubes. How these interact controls observable
+          behaviour such as pulsar glitches and magnetic-field evolution. I work out that physics
+          from the microscopic level up.</p>
+        <div class="cards">
+          <div class="card">
+            <div class="kicker">Inner crust</div>
+            <h3>Superfluid vortices in a nuclear lattice</h3>
+            <p>Microscopic modelling, based on nuclear energy density functionals, of quantised neutron vortices
+              in the crystal of nuclei that forms the inner crust. These vortices pin to the lattice, and
+              pinning underlies the leading explanation of pulsar glitches. Work in progress.</p>
+          </div>
+          <div class="card">
+            <div class="kicker">Outer core</div>
+            <h3>Vortices, flux tubes &amp; type-1.5 superconductivity</h3>
+            <p>Two-component Ginzburg–Landau modelling of the coupled neutron superfluid and proton superconductor,
+              minimised numerically in 2D. We find "fluxtube bouquets": several magnetic flux tubes bound
+              around a single neutron vortex. We also find a type-1.5 regime where flux tubes self-assemble into clusters.</p>
+          </div>
+          <div class="card muted">
+            <div class="kicker">Earlier work</div>
+            <h3>Dark-matter-admixed neutron stars</h3>
+            <p>Equations of state for neutron stars with a fermionic dark-matter component, including
+              Brueckner–Hartree–Fock-informed nucleon masses and finite-entropy (hot) cores. I compute stellar
+              observables, the sound speed and conformality signatures (Master's work).</p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-			<!-- Three -->
-				<section id="three" class="spotlight style3 left">
-					<span class="image fit main"><img src="images/pic04.jpg" alt="" /></span>
-					<div class="content">
-						<header>
-							<h2>Gaming and 3-D modeling</h2>
-							<p><b>How he spends his free time</b></p>
-						</header>
-						<p><b>If you made it this far, congratulations! Check out his PSN gamertag ( top left corner of this page ) and if you're down to play some vdieo games,
-						hit him up anytime. He mostly plays FPS like Apex Legends or The Finals but also enjoys RPGs like Elden Ring and Assasins Creed. <br \> 
-						He also did some 3-D modeling on Blender making a few animations and renders for fun ( he got farther than the donut tutorial guys ) </b></p>
-						<ul class="actions">
-							<li><a href="#" class="button">Learn More</a></li>
-						</ul>
-					</div>
-					<a href="#four" class="goto-next scrolly">Next</a>
-				</section>
+    <!-- Publications -->
+    <section id="publications" class="block">
+      <div class="wrap">
+        <h2>Publications</h2>
+        <p class="section-sub">Full, always-current list on
+          <a href="https://inspirehep.net/authors/2938666">INSPIRE</a> and <a href="https://orcid.org/0009-0003-4812-1047">ORCID</a>.</p>
 
-			<!-- Four -->
-				<section id="four" class="wrapper style1 special fade-up">
-					<div class="container">
-						<header class="major">
-							<h2>Previous Research Experiences</h2>
-							<p><b>A collection of his past experience, projects and ventures</b></p>
-						</header>
-						<div class="box alt">
-							<div class="row gtr-uniform">
-								<section class="col-4 col-6-medium col-12-xsmall">
-									<span class="icon solid alt major fa-solid fa-pen-nib"></span>
-									<h3>Masters Thesis</h3>
-									<p><b>Dark Matter Admixed Neutron Stars with BHF Motivated Effective Nucleon Masses</b></p>
-								</section>
-								<section class="col-4 col-6-medium col-12-xsmall">
-									<span class="icon solid alt major fa-solid fa-pen"></span>
-									<h3>Semester Research Project</h3>
-									<p><b>Data Analysis of Solar Magnetic Vortices</b></p>
-								</section>
-								<section class="col-4 col-6-medium col-12-xsmall">
-									<span class=" icon solid alt major fa-solid fa-marker"></span>
-									<h3>Internship Project</h3>
-									<p><b>Study of Parker Instability and models (MHD)</b></p>
-								</section>
-								<section class="col-4 col-6-medium col-12-xsmall">
-									<span class="icon solid alt major fa-solid fa-wrench"></span>
-									<h3>Ultrasensitive Fourimeter</h3>
-									<p><b>Invented an affordable fluorimeter for igem team 2023 from IISER TVM</b></p>
-								</section>
-								<section class="col-4 col-6-medium col-12-xsmall">
-									<span class="icon solid alt major fa-solid fa-flask"></span>
-									<h3>Auto-Titrator</h3>
-									<p><b>Potentiometric autotitrator: Now seeking funding from Indian Govt for development</b></p>
-								</section>
-								<section class="col-4 col-6-medium col-12-xsmall">
-									<span class="icon solid alt major fa-solid fa-desktop"></span>
-									<h3>Website development</h3>
-									<p><b>A commercial website targeted at academics is under development</b></p>
-								</section>
-							</div>
-						</div>
-						<footer class="major">
-							<ul class="actions special">
-								<li><a href="#" class="button">Click for more details</a></li>
-							</ul>
-						</footer>
-					</div>
-				</section>
+        <div class="pub-group">Neutron-star superfluidity (PhD)</div>
+        <ul class="pubs">
+          <li class="pub">
+            <div class="year">2026</div>
+            <div>
+              <div class="title">Fluxtube Bouquets and Type-1.5 Clustering in Superfluid Neutron Star Cores<span class="badge first">First author</span></div>
+              <div class="authors"><span class="me">A. Karekkat</span>, G. Montefusco, M. Antonelli</div>
+              <div class="venue">Preprint</div>
+              <div class="plinks"><a href="https://arxiv.org/abs/2608.25943">arXiv:2608.25943</a></div>
+            </div>
+          </li>
+        </ul>
 
-			<!-- Five -->
-				<!--<section id="five" class="wrapper style2 special fade">
-					<div class="container">
-						<header>
-							<h2>Contact Me</h2>
-							<p>Oops! This part is still under work! Sorry! </p>
-						</header>
-						<form method="post" action="#" class="cta">
-							<div class="row gtr-uniform gtr-50">
-								<div class="col-8 col-12-xsmall"><input type="email" name="email" id="email" placeholder="Your Email Address" /></div>
-								<div class="col-4 col-12-xsmall"><input type="submit" value="Get Started" class="fit primary" /></div>
-							</div>
-						</form>
-					</div>
-				</section> -->
-			<!-- Footer -->
-				<footer id="footer" class="wrapper style2 special fade">
-					<div class="container">
-					<header>
-							<h2>Contact Me</h2>
-					</header>
-					</div>
-					<ul class="icons">
-						<li><a href="https://x.com/AKarekkat" class="icon brands alt fa-twitter"><span class="label">Twitter</span></a></li>
-						<li><a href="https://www.linkedin.com/in/adarsh-karekkat-7432b5220" class="icon brands alt fa-linkedin-in"><span class="label">LinkedIn</span></a></li>
-						<li><a href="https://www.instagram.com/_mea._.maxima._.culpa_/" class="icon brands alt fa-instagram"><span class="label">Instagram</span></a></li>
-						<li><a href="https://github.com/O-slyfox-O" class="icon brands alt fa-github"><span class="label">GitHub</span></a></li>
-						<li><a href="mailto:adarsh.karekkat@unicaen.fr" class="icon solid alt fa-envelope"><span class="label">Email</span></a></li>
-					</ul>
-					
-				</footer>
+        <div class="pub-group">Dark-matter-admixed neutron stars (Master's)</div>
+        <ul class="pubs">
+          <li class="pub">
+            <div class="year">2026</div>
+            <div>
+              <div class="title">Observables and conformal properties of dark matter admixed isentropic neutron stars</div>
+              <div class="authors">A. Das, P. Jaikumar, <span class="me">A. Karekkat</span>, T. Mandal</div>
+              <div class="venue">Preprint</div>
+              <div class="plinks"><a href="https://arxiv.org/abs/2606.23620">arXiv:2606.23620</a></div>
+            </div>
+          </li>
+          <li class="pub">
+            <div class="year">2026</div>
+            <div>
+              <div class="title">Neutron Stars with BHF Informed Nucleon Masses</div>
+              <div class="authors">A. Das, P. Jaikumar, <span class="me">A. Karekkat</span>, T. Mandal</div>
+              <div class="venue">Springer Proc. Phys. 432, 75 (2026), 26th DAE-BRNS High Energy Physics Symposium, Varanasi</div>
+              <div class="plinks"><a href="https://doi.org/10.1007/978-981-95-1513-4_14">DOI</a></div>
+            </div>
+          </li>
+          <li class="pub">
+            <div class="year">2025</div>
+            <div>
+              <div class="title">Effects of a Brueckner–Hartree–Fock-corrected effective mass on speed of sound, conformality, and observables of dark matter–admixed neutron stars</div>
+              <div class="authors">A. Das, P. Jaikumar, <span class="me">A. Karekkat</span>, T. Mandal</div>
+              <div class="venue">Physical Review C 112, 055803 (2025)</div>
+              <div class="plinks"><a href="https://doi.org/10.1103/9qlh-w64b">DOI</a><a href="https://arxiv.org/abs/2506.15328">arXiv:2506.15328</a></div>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
 
-		</div>
+    <!-- Experience -->
+    <section id="experience" class="block">
+      <div class="wrap">
+        <h2>Experience &amp; Education</h2>
+        <div class="timeline">
+          <div class="tl">
+            <div class="when">Oct 2024 – 2027 (expected)</div>
+            <h3>PhD in Theoretical Nuclear Astrophysics</h3>
+            <div class="org">LPC Caen, CNRS/IN2P3 &amp; Université de Caen Normandie, France</div>
+            <ul>
+              <li>Advisors: <a href="https://www.lpc-caen.in2p3.fr/francesca-gulminelli-loin-du-modele-standard/">Prof. Francesca Gulminelli</a>
+                and <a href="https://annuaire.in2p3.fr/7451-9837/marco-antonelli">Dr. Marco Antonelli</a></li>
+              <li>Superfluidity and superconductivity in neutron-star crusts and cores: microscopic simulations,
+                Ginzburg–Landau theory, constrained energy minimisation on HPC clusters</li>
+            </ul>
+          </div>
+          <div class="tl">
+            <div class="when">2017 – 2023</div>
+            <h3>BS-MS (integrated Bachelor's &amp; Master's), Physics</h3>
+            <div class="org">Indian Institute of Science Education and Research (IISER) Thiruvananthapuram, India</div>
+            <ul>
+              <li>Master's thesis: <em>Dark Matter Admixed Neutron Stars with BHF-Motivated Effective Nucleon Masses</em>, advised by <a href="https://sites.google.com/view/pppgroupiiser-tvm">Dr. Tanumoy Mandal</a>. It led to three publications</li>
+              <li>Research project: data analysis of solar magnetic vortices</li>
+              <li>Internship: Parker instability and its magnetohydrodynamic (MHD) models</li>
+              <li>iGEM 2023 team (IISER TVM): designed the team's affordable ultra-sensitive fluorimeter.
+                The team won the Undergraduate Diagnostics track prize and the device is now a granted patent</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
 
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/jquery.scrolly.min.js"></script>
-			<script src="assets/js/jquery.dropotron.min.js"></script>
-			<script src="assets/js/jquery.scrollex.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
+    <!-- Skills -->
+    <section id="skills" class="block">
+      <div class="wrap">
+        <h2>Skills</h2>
+        <div class="cards">
+          <div class="card">
+            <div class="kicker">Modelling &amp; mathematics</div>
+            <div class="chips">
+              <span class="chip">Quantum many-body theory</span>
+              <span class="chip">Nuclear density functionals</span>
+              <span class="chip">Ginzburg–Landau theory</span>
+              <span class="chip">Constrained optimisation</span>
+              <span class="chip">Nonlinear PDEs</span>
+              <span class="chip">Statistical &amp; Bayesian inference</span>
+              <span class="chip">Model fitting &amp; uncertainty</span>
+            </div>
+          </div>
+          <div class="card">
+            <div class="kicker">Computing</div>
+            <div class="chips">
+              <span class="chip">Python (NumPy, SciPy, Matplotlib)</span>
+              <span class="chip">HPC &amp; parallel computing</span>
+              <span class="chip">Numerical methods</span>
+              <span class="chip">Linux</span>
+              <span class="chip">Git</span>
+              <span class="chip">LaTeX</span>
+            </div>
+          </div>
+          <div class="card">
+            <div class="kicker">Hardware &amp; languages</div>
+            <div class="chips">
+              <span class="chip">Arduino / ESP32</span>
+              <span class="chip">Sensors &amp; instrumentation</span>
+              <span class="chip">Blender 3-D</span>
+              <span class="chip">English</span>
+              <span class="chip">Malayalam</span>
+              <span class="chip">Tamil</span>
+              <span class="chip">Hindi</span>
+              <span class="chip">French (A2)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-	</body>
+    <!-- Inventions -->
+    <section id="inventions" class="block">
+      <div class="wrap">
+        <h2>Inventions</h2>
+        <p class="section-sub">I like problems where the obvious solution is too expensive. I take them from idea
+          to a working device, and some have become a patent and prizes.</p>
+        <div class="maker">
+          <figure class="maker-media">
+            <video autoplay muted loop playsinline poster="images/maker-poster.jpg" aria-label="The iGEM 2023 diagnostic device and a Rubens tube in action">
+              <source src="images/maker.mp4" type="video/mp4" />
+            </video>
+            <figcaption>Left: hardware design of the iGEM 2023 diagnostic device. Top right: a Rubens tube I built, which makes standing sound waves visible in flames. Bottom right: the device running.</figcaption>
+          </figure>
+          <div class="maker-list">
+            <div class="card">
+              <div class="kicker">Patent granted · iGEM 2023 prize</div>
+              <h3>Ultra-sensitive fluorimeter</h3>
+              <dl class="pbr">
+                <dt>Problem</dt><dd>Point-of-care diagnostics need fluorescence detection that is portable, ultra-precise and <em>cheap</em>. Benchtop fluorimeters are precise, but neither portable nor cheap.</dd>
+                <dt>Built</dt><dd>A pocket-sized reader for a microfluidic biomarker test. A high-gain sensor makes the usual costly amplifier unnecessary, so the parts cost about <b>$27</b>.</dd>
+                <dt>Result</dt><dd>Granted patent. IISER TVM's iGEM 2023 team won the Undergraduate Diagnostics track prize. <a href="https://2023.igem.wiki/iiser-tvm/hardware">Hardware details &rarr;</a></dd>
+              </dl>
+            </div>
+            <div class="card">
+              <div class="kicker">₹25,000 prize</div>
+              <h3>Potentiometric auto-titrator</h3>
+              <dl class="pbr">
+                <dt>Problem</dt><dd>Human error in manual titration still costs yield and purity. Small producers in developing economies cannot afford commercial auto-titrators, which keeps them out of global markets.</dd>
+                <dt>Built</dt><dd>An affordable microcontroller system that reads the electrode potential and doses reagent automatically to find the end-point.</dd>
+                <dt>Result</dt><dd>Won a ₹25,000 innovation prize.</dd>
+              </dl>
+            </div>
+            <div class="card">
+              <div class="kicker">For the joy of it</div>
+              <h3>Rubens tube &amp; other builds</h3>
+              <p>Physics demonstrations and a steady stream of Arduino and ESP32 gadgets: some useful,
+                all instructive.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Beyond work -->
+    <section id="beyond" class="block">
+      <div class="wrap">
+        <h2>Beyond work</h2>
+        <div class="cards">
+          <div class="card">
+            <div class="kicker">3-D modelling</div>
+            <h3>Blender</h3>
+            <p>I model, render and animate scenes in Blender, comfortably past the famous donut tutorial.</p>
+          </div>
+          <div class="card">
+            <div class="kicker">Gaming</div>
+            <h3>Fast reflexes, long campaigns</h3>
+            <p>Mostly competitive FPS (Apex Legends, The Finals), with time for big RPGs like Elden Ring and
+              Assassin's Creed. Up for a match? Find me on PSN as <b>O_slyfox_O</b>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="block contact">
+      <div class="wrap">
+        <h2>Get in touch</h2>
+        <p class="section-sub" style="margin-left:auto;margin-right:auto">I'm open to conversations about research
+          collaborations and roles in academia or industry, especially quantitative and modelling-heavy positions.</p>
+        <div class="links">
+          <a class="btn primary" href="mailto:karekkat@lpccaen.in2p3.fr"><i class="fas fa-envelope"></i> karekkat@lpccaen.in2p3.fr</a>
+          <a class="btn" href="https://www.linkedin.com/in/adarsh-karekkat-7432b5220"><i class="fab fa-linkedin-in"></i> LinkedIn</a>
+          <a class="btn" href="https://x.com/AKarekkat"><i class="fab fa-twitter"></i> X</a>
+        </div>
+        <p class="where" style="margin-top:24px">LPC Caen · 6 Boulevard du Maréchal Juin · 14050 Caen, France</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p class="ps"><b>P.S.</b> You've been watching physics the whole time. The background is a live simulation:
+        tracer particles swirling around a triangular (Abrikosov) lattice of quantum vortices. Lattices like this
+        thread the superfluid inside every spinning neutron star, and each vortex carries exactly one quantum of
+        circulation, <i>h</i>/2<i>m</i><sub>n</sub>. Watch long enough and a violet tracer will jump ship to a
+        neighbouring vortex. That part is artistic licence.</p>
+      © 2026 Adarsh Karekkat
+    </div>
+  </footer>
+
+  <script src="assets/js/vortex-bg.js"></script>
+</body>
 </html>
