@@ -3,7 +3,7 @@
   --panel: rgba(16, 23, 42, 0.72);
   --panel-border: rgba(140, 170, 220, 0.14);
   --text: #dfe6f3;
-  --muted: #93a0b8;
+  --muted: #b6c1d4;
   --accent: #6ec8eb;
   --gold: #f0be5a;
   --radius: 14px;
@@ -98,7 +98,7 @@ section.block { padding: 72px 0; }
   backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px);
 }
 .card .kicker { color: var(--accent); font-size: .8rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; margin-bottom: 8px; }
-.card p { color: #c3cbdb; font-size: .97rem; }
+.card p { color: #d6dce8; font-size: .97rem; }
 .card.muted .kicker { color: var(--muted); }
 
 /* Publications */
@@ -112,7 +112,7 @@ section.block { padding: 72px 0; }
 .pub .title { font-weight: 600; color: var(--text); }
 .pub .authors { color: var(--muted); font-size: .93rem; }
 .pub .authors .me { color: var(--text); font-weight: 600; }
-.pub .venue { font-size: .93rem; font-style: italic; color: #b7c1d4; }
+.pub .venue { font-size: .93rem; font-style: italic; color: #cfd7e4; }
 .pub .plinks { margin-top: 6px; display: flex; gap: 14px; font-size: .88rem; }
 .badge { display: inline-block; font-size: .72rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase;
   padding: 2px 8px; border-radius: 6px; margin-left: 8px; vertical-align: 2px; }
@@ -126,7 +126,7 @@ section.block { padding: 72px 0; }
   background: var(--bg); border: 2px solid var(--accent); }
 .tl .when { color: var(--gold); font-size: .88rem; font-weight: 600; }
 .tl .org { color: var(--muted); }
-.tl ul { margin: 6px 0 0; padding-left: 18px; color: #c3cbdb; font-size: .96rem; }
+.tl ul { margin: 6px 0 0; padding-left: 18px; color: #d6dce8; font-size: .96rem; }
 
 /* Skills */
 .chips { display: flex; flex-wrap: wrap; gap: 8px; }
@@ -165,8 +165,8 @@ footer { color: var(--muted); font-size: .85rem; text-align: center; padding: 40
 /* Inventions: problem -> build -> result */
 .pbr { margin: 0 0 10px; display: grid; grid-template-columns: 68px 1fr; gap: 2px 10px; font-size: .95rem; }
 .pbr dt { color: var(--muted); font-size: .78rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; padding-top: 3px; }
-.pbr dd { margin: 0; color: #c3cbdb; }
+.pbr dd { margin: 0; color: #d6dce8; }
 
 /* Easter egg */
-.ps { max-width: 46em; margin: 0 auto 18px; color: #aeb9cc; font-size: .92rem; }
+.ps { max-width: 46em; margin: 0 auto 18px; color: #c9d2e1; font-size: .92rem; }
 .ps b { color: var(--accent); font-weight: 600; }
